@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T03:17:33.183041+00:00",
+  "updated_utc": "2026-12-26T03:14:36.754863+00:00",
   "universe": "20 隻預選觀察股票，並非全美股",
   "rows": [
     {
@@ -299,7 +299,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "TSLA",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -1698,7 +1698,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "CRWD",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -3097,7 +3097,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "APP",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -4493,7 +4493,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "RIOT",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -5895,7 +5895,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "HOOD",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -7294,7 +7294,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "IONQ",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -8693,7 +8693,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "RKLB",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -10093,7 +10093,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "SMCI",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -11494,7 +11494,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "UPST",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -12892,7 +12892,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "AMD",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -14291,7 +14291,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "PLTR",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -15692,7 +15692,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "SOFI",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -17088,7 +17088,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "AFRM",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -18487,7 +18487,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "NVDA",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -18653,7 +18653,7 @@
                     -0.85,
                     1.67
                   ],
-                  "bootstrap_mean_pct": 0.4103,
+                  "bootstrap_mean_pct": 0.4104,
                   "original_mean_pct": 0.4083,
                   "center_shift_pct": 0.002
                 },
@@ -19886,7 +19886,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "MSTR",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -21285,7 +21285,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "COIN",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -22686,7 +22686,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "GME",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -24085,7 +24085,7 @@
         "status": "ok",
         "issues": [],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "HIMS",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
@@ -25486,7 +25486,7 @@
           "存在單日超過50%價格變動；需核對企業行動"
         ],
         "latest_date": "2026-12-24",
-        "age_calendar_days": 1,
+        "age_calendar_days": 2,
         "ticker": "MARA",
         "cleaning": {
           "historical_incomplete_rows_removed": 0,
